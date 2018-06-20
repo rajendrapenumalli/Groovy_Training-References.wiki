@@ -3,6 +3,10 @@ Welcome to the Groovy_Training-References wiki!
 
 References:
 https://sites.google.com/site/cbhsulmanengineer/java---j2ee-training/groovy-for-java-developers
+https://dzone.com/articles/introduction-groovy
+
+
+
 
 
 Training Contents:
